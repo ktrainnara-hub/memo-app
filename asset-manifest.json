@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/memo-app/static/css/main.30065d96.css",
+    "main.js": "/memo-app/static/js/main.f2959eac.js",
+    "index.html": "/memo-app/index.html",
+    "main.30065d96.css.map": "/memo-app/static/css/main.30065d96.css.map",
+    "main.f2959eac.js.map": "/memo-app/static/js/main.f2959eac.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30065d96.css",
+    "static/js/main.f2959eac.js"
+  ]
+}
